@@ -27,6 +27,7 @@ var (
 	mySqlDSN      string
 	postgresDSN   string
 	clickhouseDSN string
+	oracleDSN     string
 )
 
 func init() {
@@ -40,6 +41,7 @@ func init() {
 	mySqlDSN = env("MYSQL_URI", "mysql://root:password@tcp(127.0.0.1:3306)/")
 	postgresDSN = env("POSTGRES_URI", "postgres://gorse:gorse_pass@127.0.0.1/")
 	clickhouseDSN = env("CLICKHOUSE_URI", "clickhouse://127.0.0.1:8123/")
+	oracleDSN = env("ORACLE_URI", "")
 }
 
 type testSQLDatabase struct {
